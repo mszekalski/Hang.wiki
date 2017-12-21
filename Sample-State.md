@@ -1,6 +1,6 @@
 Sample State
 
-
+```
   entities: {
     threads/channel: {
       id: {
@@ -46,3 +46,4 @@ messages: {
     username: ,
     img_url/icon: 
   }
+```
