@@ -29,6 +29,7 @@ messages: {
         username: ,
         img_url/icon: ,
         channels/threads:
+        direct_messages: *should the above and this be the same?*
       }
     }
   },
