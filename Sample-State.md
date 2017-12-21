@@ -6,8 +6,8 @@ Sample State
       id: {
         id: 1,
         title/topic: "App Academy",
-        users: *unsure about this, join table?*,
-        messages: *unsure about this, join table?*,
+        users: unsure about this, join table?,
+        messages: unsure about this, join table?,
         creator:
       },
     }
