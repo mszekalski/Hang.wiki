@@ -1,5 +1,5 @@
 
-```
+
 1. New account creation, login, and guest/demo login
 2. A production README
 3. Hosting on Heroku
@@ -8,4 +8,3 @@
 6. Direct Message
 7. Teams or multi-person DM
 
-```
