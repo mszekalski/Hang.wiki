@@ -2,13 +2,15 @@ Sample State
 
 ```
   entities: {
-    threads/channel: {
+    threads: {
       id: {
         id: 1,
         title/topic: "App Academy",
         users: ,
         messages: ,
         creator:
+        type: (DM/Channel)
+        messages: (array of message ids)
       },
     }
 messages: {
@@ -28,8 +30,9 @@ messages: {
         id: ,
         username: ,
         img_url/icon: ,
-        channels/threads:
-        direct_messages: *should the above and this be the same?*
+        channels: channelIds
+        direct_messages: directMessageIds
+        
       }
     }
   },
