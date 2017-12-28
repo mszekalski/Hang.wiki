@@ -30,5 +30,5 @@ Component Hierarchy
 
 * TopBar
 *     Components:
-*         MemberIndex?
+*         MemberIndex
 *         Search
