@@ -20,8 +20,8 @@ Schema tables
 | :---         |     :---:      |          ---: |
 | id   | integer     | not null, primary key    |
 | creator_id   | integer     | not null    |
-| topic   | string     | not null, indexed    |
-| title   | string     | not null, unique    |
+| topic   | string     | indexed    |
+| title   | string     | unique    |
 | private  | boolean     | not null, default false    |
 | created_at   | date time     | not null    |
 | updated_at     | date time       | not null     |
