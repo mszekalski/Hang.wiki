@@ -16,7 +16,6 @@ Component Hierarchy
 *         SessionButtonsContainer + SessionButtons
 *             State: session
 *         ChannelsContainer+ChannelsButtons
-*             State: ?
 *         DirectMessageContainer+DirectMessageButtons
 
 * Message/ThreadIndexContainer + Message/ThreadIndex
@@ -27,9 +26,9 @@ Component Hierarchy
 * MessageFormContainer + MessageForm
 *     Route: /#/message/new
 *     State:errors.messageFrom
-*     Bottom bar/text input?
+*     Bottom bar/text input
 
 * TopBar
 *     Components:
-*         MemberIndex? 
-*         Search?
+*         MemberIndex?
+*         Search
