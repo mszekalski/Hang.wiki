@@ -24,6 +24,6 @@ messages/thread
 ```
 GET /api/channels - returns relevant channels (filtered by data/params(channel?)
 POST /api/channels - creates a new message/thread/channel?
-GET /api/channels/users? - be able to return all members of a channel/thread?
+GET /api/channels/users - be able to return all members of a channel/thread
 ```
 
