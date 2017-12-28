@@ -12,6 +12,7 @@
 ## 5. Channels
 * Users can create channels and add multiple other uses to channel
 * Users can join channel independently 
+* Users CANNOT join private channels without invitation
 * Correct styling
 * Smooth/bug free
 
