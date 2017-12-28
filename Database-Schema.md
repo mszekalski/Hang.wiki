@@ -22,7 +22,7 @@ Schema tables
 | creator_id   | integer     | not null    |
 | topic   | string     | not null, indexed    |
 | title   | string     | not null, unique    |
-| private (DM/Public Channel)  | boolean     | not null    |
+| private  | boolean     | not null, default false    |
 | created_at   | date time     | not null    |
 | updated_at     | date time       | not null     |
 
