@@ -8,4 +8,4 @@ Wireframes
 
 ![](https://i.imgur.com/NeyBcKy.png)
 
-![](https://i.imgur.com/NeyBcKy.png)
+![](https://i.imgur.com/BT6ZTuR.png)
